@@ -1,0 +1,54 @@
+{
+  "selection_method": "Deterministic random sampling with seed 42, two examples per outcome category and six distinct ground-truth classes.",
+  "seed": 42,
+  "examples": [
+    {
+      "category": "KD corrects baseline",
+      "test_index": 589,
+      "image_path": "data/processed/test/email/test-email-200-00190.tiff",
+      "true_label": "email",
+      "baseline_prediction": "letter",
+      "kd_prediction": "email"
+    },
+    {
+      "category": "KD corrects baseline",
+      "test_index": 202,
+      "image_path": "data/processed/test/budget/test-budget-200-00003.tiff",
+      "true_label": "budget",
+      "baseline_prediction": "specification",
+      "kd_prediction": "budget"
+    },
+    {
+      "category": "Both incorrect",
+      "test_index": 2517,
+      "image_path": "data/processed/test/resume/test-resume-200-00118.tiff",
+      "true_label": "resume",
+      "baseline_prediction": "questionnaire",
+      "kd_prediction": "questionnaire"
+    },
+    {
+      "category": "Both incorrect",
+      "test_index": 3078,
+      "image_path": "data/processed/test/specification/test-specification-200-00080.tiff",
+      "true_label": "specification",
+      "baseline_prediction": "memo",
+      "kd_prediction": "questionnaire"
+    },
+    {
+      "category": "Baseline correct, KD incorrect",
+      "test_index": 1606,
+      "image_path": "data/processed/test/memo/test-memo-200-00007.tiff",
+      "true_label": "memo",
+      "baseline_prediction": "memo",
+      "kd_prediction": "invoice"
+    },
+    {
+      "category": "Baseline correct, KD incorrect",
+      "test_index": 2820,
+      "image_path": "data/processed/test/scientific-report/test-scientific-report-200-00022.tiff",
+      "true_label": "scientific-report",
+      "baseline_prediction": "scientific-report",
+      "kd_prediction": "budget"
+    }
+  ]
+}

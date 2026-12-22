@@ -1,0 +1,26 @@
+{
+    "model": "vit_tiny_patch16_224.augreg_in21k_ft_in1k",
+    "experiment": "student_kd",
+    "test_images": 3199,
+    "correct_predictions": 2448,
+    "test_accuracy_percent": 76.52,
+    "test_loss": 0.8092,
+    "per_class_accuracy": {
+        "advertisement": 81.0,
+        "budget": 76.5,
+        "email": 94.0,
+        "file-folder": 91.0,
+        "form": 56.0,
+        "handwritten": 90.5,
+        "invoice": 75.0,
+        "letter": 79.5,
+        "memo": 68.0,
+        "news-article": 89.5,
+        "presentation": 73.0,
+        "questionnaire": 58.5,
+        "resume": 87.5,
+        "scientific-publication": 76.88,
+        "scientific-report": 45.0,
+        "specification": 82.5
+    }
+}

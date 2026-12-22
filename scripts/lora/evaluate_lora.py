@@ -14,11 +14,11 @@ from scripts.data_pipeline.prepare_vit_dataset import (
 
 from scripts.lora.lora_attention import LoRAMultiheadAttention
 
-RANK = 4
-ALPHA = 8
+RANK = 8
+ALPHA = 16
 
 # Datensatzteil für die Auswertung auswählen
-EVALUATION_SPLIT = "test"  # "validation" oder "test"
+EVALUATION_SPLIT = "validation"  # "validation" oder "test"
 
 if EVALUATION_SPLIT == "test":
     data_loader = test_loader

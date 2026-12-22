@@ -1,0 +1,31 @@
+{
+    "model": "vit_tiny_patch16_224.augreg_in21k_ft_in1k",
+    "experiment": "baseline",
+    "pretrained": true,
+    "seed": 42,
+    "epochs": 3,
+    "batch_size": 8,
+    "learning_rate": 0.0001,
+    "total_parameters": 5527504,
+    "trainable_parameters": 5527504,
+    "history": [
+        {
+            "epoch": 1,
+            "train_loss": 1.4967,
+            "validation_loss": 1.1407,
+            "validation_accuracy_percent": 64.53
+        },
+        {
+            "epoch": 2,
+            "train_loss": 0.9874,
+            "validation_loss": 1.0091,
+            "validation_accuracy_percent": 68.56
+        },
+        {
+            "epoch": 3,
+            "train_loss": 0.7621,
+            "validation_loss": 0.9529,
+            "validation_accuracy_percent": 71.66
+        }
+    ]
+}

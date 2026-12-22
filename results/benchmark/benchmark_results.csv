@@ -1,0 +1,4 @@
+model,parameters,checkpoint_mib,median_latency_ms,mean_latency_ms
+teacher_lora_r8,86105872,328.53,47.15,47.09
+student_baseline,5527504,21.13,9.49,9.69
+student_kd,5527504,21.13,10.0,9.83

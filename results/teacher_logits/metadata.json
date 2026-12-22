@@ -1,0 +1,7 @@
+{
+    "teacher": "ViT-B/16 + LoRA Rank 8",
+    "num_images": 16000,
+    "num_classes": 16,
+    "batch_size": 4,
+    "checkpoint": "/Users/joudnassar/Developer/HSBI/Deep learning/RVL-CDIP-ViT-Classification/checkpoints/vit_lora_r8/best.pth"
+}
